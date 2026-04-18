@@ -1,0 +1,9 @@
+services:
+  live-and-dive-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: live-and-dive-web
+    restart: unless-stopped
+    ports:
+      - "5000:80"
