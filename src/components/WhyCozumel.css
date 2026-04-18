@@ -1,0 +1,67 @@
+.why-cozumel {
+  padding: 80px 20px;
+  background-image: url('/caribbean-colombia.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: scroll;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.why-cozumel::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.why-cozumel-container {
+  max-width: 900px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.why-cozumel-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.why-cozumel-text {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: white;
+  max-width: 800px;
+  margin: 0 auto;
+  font-weight: 400;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+  .why-cozumel {
+    padding: 60px 20px;
+  }
+
+  .why-cozumel-title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+
+  .why-cozumel-text {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+}
